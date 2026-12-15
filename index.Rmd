@@ -1,8 +1,6 @@
 ---
-title: "My first website"
-author: "Simona Picardi"
-date: "2026-12-15"
-output: html_document
+title: "New landing page"
+output: github_document
 knit: (function(input, ...) {
     rmarkdown::render(
       input,
@@ -11,16 +9,28 @@ knit: (function(input, ...) {
   })
 ---
 
-# Website publishing demo
-
-Here is how to publish a website from a Markdown-generated HTML file using GitHub Pages.
-
-```{r elephant, echo = FALSE, eval = TRUE, out.height='50%', out.width='50%'}
-knitr::include_graphics("img/cartoon-elephant-animal-illustration-vector.jpg")
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
 ```
 
-For more information about GitHub Pages, read the [documentation](https://docs.github.com/en/pages). 
+## GitHub Documents
 
-## Chapters
+This is an R Markdown format used for publishing markdown documents to GitHub. When you click the **Knit** button all R code chunks are run and a markdown file (.md) suitable for publishing to GitHub is generated.
 
-* [Chapter 1](https://picardis.github.io/test-website/ch1): Create a website with multiple pages
+## Including Code
+
+You can include R code in the document as follows:
+
+```{r cars}
+summary(cars)
+```
+
+## Including Plots
+
+You can also embed plots, for example:
+
+```{r pressure, echo=FALSE}
+plot(pressure)
+```
+
+Note that the `echo = FALSE` parameter was added to the code chunk to prevent printing of the R code that generated the plot.
