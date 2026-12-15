@@ -3,6 +3,12 @@ title: "My first website"
 author: "Simona Picardi"
 date: "2026-12-15"
 output: html_document
+knit: (function(input, ...) {
+    rmarkdown::render(
+      input,
+      output_dir = "docs"
+    )
+  })
 ---
 
 # Website publishing demo
