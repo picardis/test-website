@@ -19,3 +19,4 @@ Here is how to publish a website from a Markdown-generated HTML file using GitHu
 knitr::include_graphics("img/cartoon-elephant-animal-illustration-vector.jpg")
 ```
 
+For more information about GitHub Pages, read the [documentation](https://docs.github.com/en/pages). 
