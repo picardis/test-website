@@ -20,3 +20,7 @@ knitr::include_graphics("img/cartoon-elephant-animal-illustration-vector.jpg")
 ```
 
 For more information about GitHub Pages, read the [documentation](https://docs.github.com/en/pages). 
+
+## Chapters
+
+* [Chapter 1](https://picardis.github.io/test-website/ch1): Create a website with multiple pages

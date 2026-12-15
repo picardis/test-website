@@ -1,0 +1,16 @@
+---
+title: "Chapter 1"
+author: "Simona Picardi"
+date: "2026-12-15"
+output: html_document
+knit: (function(input, ...) {
+    rmarkdown::render(
+      input,
+      output_dir = "docs"
+    )
+  })
+---
+
+# Adding multiple pages to a GitHub Pages website
+
+Here is how to turn a single-page website into a multiple-page website. 
