@@ -1,0 +1,15 @@
+---
+title: "My first website"
+author: "Simona Picardi"
+date: "2026-12-15"
+output: html_document
+---
+
+# Website publishing demo
+
+Here is how to publish a website from a Markdown-generated HTML file using GitHub Pages.
+
+```{r elephant, echo = FALSE, eval = TRUE, out.height='50%', out.width='50%'}
+knitr::include_graphics("img/cartoon-elephant-animal-illustration-vector.jpg")
+```
+
